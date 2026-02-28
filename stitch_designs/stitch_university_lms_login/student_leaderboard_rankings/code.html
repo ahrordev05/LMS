@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Student Leaderboard &amp; Rankings</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#2563EB",
+                        "background-light": "#F8FAFC",
+                        "background-dark": "#0F172A",
+                    },
+                    fontFamily: {
+                        display: ["Inter", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "1rem",
+                    },
+                },
+            },
+        };
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .ios-blur {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }.no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex justify-center">
+<main class="w-full max-w-[430px] bg-white dark:bg-slate-900 min-h-screen shadow-2xl relative overflow-hidden flex flex-col">
+<div class="h-12 w-full flex items-center justify-between px-8 pt-4">
+<span class="text-sm font-semibold">9:41</span>
+<div class="flex gap-1.5 items-center">
+<span class="material-icons-round text-[18px]">signal_cellular_alt</span>
+<span class="material-icons-round text-[18px]">wifi</span>
+<span class="material-icons-round text-[18px]">battery_full</span>
+</div>
+</div>
+<header class="px-6 py-4 flex items-center justify-between">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800">
+<span class="material-icons-round">chevron_left</span>
+</button>
+<h1 class="text-lg font-bold">Leaderboard</h1>
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800">
+<span class="material-icons-round">share</span>
+</button>
+</header>
+<section class="px-6 pt-2 pb-6">
+<div class="bg-primary rounded-3xl p-6 text-white shadow-lg shadow-blue-500/20 relative overflow-hidden">
+<div class="absolute -right-8 -top-8 w-32 h-32 bg-white/10 rounded-full blur-2xl"></div>
+<div class="absolute -left-4 -bottom-4 w-24 h-24 bg-white/10 rounded-full blur-xl"></div>
+<div class="relative z-10 flex items-center gap-4">
+<div class="relative">
+<img alt="Student Profile" class="w-16 h-16 rounded-2xl border-2 border-white/30 object-cover shadow-sm" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqQ1ZAfeJvBmGd7ZcWCFRAGpnLlfCaYSQuPCz8AIFK-OZ-FqNVJ5lv14k2auJUig1yiR3_4z_R-3xiZrFhHfKRu0cWDLqNePLlsgWfHcdGRKuB28HHpEC02Us1V2vN2XmKRp0oQIOp7ch0tCgttb68Trct6OFgCe0-C3mWWp0-o504HN0tpTZTPzN1bx_9yPZygd5nqZn2YC5GNOgSVXRUyn869aC_iwl9JRtb7lUPXbjIGZzOKVEgxTZE7IB7JmrDRGWYJNuXBtE"/>
+<div class="absolute -bottom-1 -right-1 bg-yellow-400 text-slate-900 text-[10px] font-bold px-1.5 py-0.5 rounded-md border-2 border-primary">#5</div>
+</div>
+<div>
+<p class="text-white/80 text-sm font-medium">Your current rank</p>
+<h2 class="text-2xl font-bold">#5 <span class="text-sm font-normal opacity-90 ml-1">in Faculty</span></h2>
+</div>
+</div>
+<div class="mt-6 flex justify-between items-end">
+<div>
+<p class="text-white/60 text-xs uppercase tracking-wider font-semibold">Total GPA</p>
+<p class="text-xl font-bold">3.88</p>
+</div>
+<div class="text-right">
+<p class="text-white/60 text-xs uppercase tracking-wider font-semibold">Department</p>
+<p class="text-sm font-medium">Computer Science</p>
+</div>
+</div>
+</div>
+</section>
+<nav class="px-6 mb-4">
+<div class="bg-slate-100 dark:bg-slate-800 p-1.5 rounded-2xl flex">
+<button class="flex-1 py-2.5 text-sm font-semibold rounded-xl bg-white dark:bg-slate-700 shadow-sm transition-all text-primary dark:text-white">GPA</button>
+<button class="flex-1 py-2.5 text-sm font-semibold rounded-xl text-slate-500 dark:text-slate-400 transition-all">Attendance</button>
+<button class="flex-1 py-2.5 text-sm font-semibold rounded-xl text-slate-500 dark:text-slate-400 transition-all">Participation</button>
+</div>
+</nav>
+<section class="flex-1 px-6 overflow-y-auto no-scrollbar pb-10">
+<div class="flex flex-col gap-3">
+<div class="flex items-center gap-4 p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-700/50">
+<div class="w-8 flex justify-center">
+<span class="material-icons-round text-yellow-500 text-2xl">emoji_events</span>
+</div>
+<img alt="Sarah Connor" class="w-11 h-11 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBn_kSBLuVHu2VVyZOe2WuPVZTJbZ4Mz6ykcywgrxyeyzzgEphXtNjFJWNKJheWu2RLmgMR76N5Se0QD4KMCp9VayrECA6xW8HzxYr8HPFJcFTnMTafcxfbfA5j1ylWMo7Naa9W2PDB8arDAnv5PQP96ljAh43XYTWWQsrdNKeMWvQoXKPmzdvmzV-wG6403DEwVjf7XS8edbWzEfNlt2hsUQU1Nqfj493DE91-yVlW0jUVUzECY7yMpLsR0igXoTpO8aiuRF6UC4Y"/>
+<div class="flex-1">
+<h4 class="font-bold text-sm">Sarah Connor</h4>
+<p class="text-xs text-slate-500 dark:text-slate-400">Computer Science</p>
+</div>
+<div class="text-right">
+<p class="font-bold text-primary">3.98</p>
+<p class="text-[10px] text-slate-400 uppercase font-bold">GPA</p>
+</div>
+</div>
+<div class="flex items-center gap-4 p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-700/50">
+<div class="w-8 flex justify-center">
+<span class="material-icons-round text-slate-400 text-2xl">emoji_events</span>
+</div>
+<img alt="Marcus Wright" class="w-11 h-11 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuABgyxduNHfDUCr59faWS_ukNeRvyAULWZkoZNSjd8dwe4VfcqCF_FLWGcqi3ZGtY2Rn1jdp-h2Fv7iNXIbKORQzM6v9hz0dQ9HwHsz-LG7j6qrMc6NFHOF7ghPkDg63k0SeThWcVdxQqTq8esmG-L2cNMz_G3tdemikslvz7EdV5zrBeFGDWm_5Mey-EfFoFjwEae_yhfFki6AyaKEfQ2TJhVba0QWxaKPN08cQJlKQDC48Uw67F1M9cnmDYFG-17PGcUkPqrrIz0"/>
+<div class="flex-1">
+<h4 class="font-bold text-sm">Marcus Wright</h4>
+<p class="text-xs text-slate-500 dark:text-slate-400">Civil Engineering</p>
+</div>
+<div class="text-right">
+<p class="font-bold text-primary">3.95</p>
+<p class="text-[10px] text-slate-400 uppercase font-bold">GPA</p>
+</div>
+</div>
+<div class="flex items-center gap-4 p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-700/50">
+<div class="w-8 flex justify-center">
+<span class="material-icons-round text-orange-600/70 text-2xl">emoji_events</span>
+</div>
+<img alt="Kyle Reese" class="w-11 h-11 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqe4A3mhY9QxpMC5hP6mX9G3qaOPTLYfhG1YFzcA_tbLH3-jv1h9Ixktc3wpqDFRhxQ4WXCl1oHhe5eEzDYQv3Cuo84c3QJ_P7L3f15Nh0cO-A8mqWuAypNK0mxp9o3KErfqidBePJJzoVlebchYsNMRErI8g4H-XYFzVf_HKV5wMeiHGSkY7OIXKCuXrJvVlxf6KLPmSmJbCT3WG6ULcY_PB_GZVfNFlWoYC3hUVipl778W8F2Ybp100Fy15LsCkHdFsK1ye6Uto"/>
+<div class="flex-1">
+<h4 class="font-bold text-sm">Kyle Reese</h4>
+<p class="text-xs text-slate-500 dark:text-slate-400">Business Admin</p>
+</div>
+<div class="text-right">
+<p class="font-bold text-primary">3.92</p>
+<p class="text-[10px] text-slate-400 uppercase font-bold">GPA</p>
+</div>
+</div>
+<div class="flex items-center gap-4 p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-700/50">
+<div class="w-8 flex justify-center">
+<span class="text-sm font-bold text-slate-400">4</span>
+</div>
+<img alt="T-800" class="w-11 h-11 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYbpyT78sqnjo0T2wgJ7OYEcXNHdMlk1gZAnWuLC5iuPlevcDvEx0I1xbAL-15w06TB1vnuZOJLIK-xYqno9vcw2EdpB3JCdUkzxRUR6Qza-gNYr8aNwxhd3QGk3r_f48rqrA7kX_VzzJJWFZopxySyHFGlymBsRHzDhvSdXie8a1ArK5ot3G7UcV8ZDBAEj57NzcB-hLAtW9H3UeofcMdnoTRSppMKwWDdqZ-5RPGeU6Jw2wk7iXxhgUf3tJG_YsK8ACWhS9gClI"/>
+<div class="flex-1">
+<h4 class="font-bold text-sm">Katherine Brewster</h4>
+<p class="text-xs text-slate-500 dark:text-slate-400">Physics</p>
+</div>
+<div class="text-right">
+<p class="font-bold text-primary">3.90</p>
+<p class="text-[10px] text-slate-400 uppercase font-bold">GPA</p>
+</div>
+</div>
+<div class="flex items-center gap-4 p-4 rounded-2xl bg-blue-50 dark:bg-primary/20 border border-primary/20 ring-2 ring-primary/30 scale-[1.02] transition-transform">
+<div class="w-8 flex justify-center">
+<span class="text-sm font-bold text-primary">5</span>
+</div>
+<img alt="User Avatar" class="w-11 h-11 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCW8Zu5nxYZkhIjoeiFdGY0iUs940KOVH2YG6lV7I4MHjPwwVoolmmXoZGhul-IcpvnlmLXTymZqdgoJFmm4a8devCiEyncI4uAA-2aSmGVBN_L39MZZmAgA8itVkp_OEJcMWstCwhSGAofRGsLlVh-VttDP1HfXqsrblCWWsyDWcGrdEsJuTKV5qV70Wj9AEdlHAsBKZ3SrBEu9b30hP3kSLkRwc65wJhhRvnG2bAlYNWf2F-eaE5-enRBS11PVRJpsMeoPtIwPW0"/>
+<div class="flex-1">
+<h4 class="font-bold text-sm text-primary dark:text-blue-400">John Doe (You)</h4>
+<p class="text-xs text-slate-500 dark:text-slate-300">Computer Science</p>
+</div>
+<div class="text-right">
+<p class="font-bold text-primary dark:text-blue-400">3.88</p>
+<p class="text-[10px] text-primary/60 dark:text-blue-400/60 uppercase font-bold">GPA</p>
+</div>
+</div>
+<div class="flex items-center gap-4 p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-700/50 opacity-70">
+<div class="w-8 flex justify-center">
+<span class="text-sm font-bold text-slate-400">6</span>
+</div>
+<img alt="Cameron" class="w-11 h-11 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDl8qj9xi75ajcxqi3yg6NSy4nnM-rzFbksZXE9NQFqhfUiDdImWWCPiMv6_I1kPbu6UZPPmSuQazAuzhEefJEXCC4iOJfOBzrtqcPubRjnrlC-YrJqCVLME0n31C3RyATiCRQMeylQEpnfuFuRlUf00oNROhdQamfkDE7bPr3pPf0MSlMApIK9QZauf3KtEoiD11JZMbsogDQlT2bWQStS11mW7s3abGDmR-Vv2Q73E9wOY0FQ2QlIckGKMh3deUw0XmYf_jQhJMI"/>
+<div class="flex-1">
+<h4 class="font-bold text-sm">Cameron Phillips</h4>
+<p class="text-xs text-slate-500 dark:text-slate-400">Cybersecurity</p>
+</div>
+<div class="text-right">
+<p class="font-bold text-primary">3.85</p>
+<p class="text-[10px] text-slate-400 uppercase font-bold">GPA</p>
+</div>
+</div>
+</div>
+</section>
+<footer class="ios-blur bg-white/80 dark:bg-slate-900/80 border-t border-slate-100 dark:border-slate-800 px-8 pt-3 pb-8 flex justify-between items-center">
+<div class="flex flex-col items-center gap-1 text-slate-400">
+<span class="material-icons-round">dashboard</span>
+<span class="text-[10px] font-medium">Home</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-slate-400">
+<span class="material-icons-round">qr_code_scanner</span>
+<span class="text-[10px] font-medium">Attend</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-primary">
+<span class="material-icons-round">leaderboard</span>
+<span class="text-[10px] font-bold">Ranking</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-slate-400">
+<span class="material-icons-round">school</span>
+<span class="text-[10px] font-medium">LMS</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-slate-400">
+<span class="material-icons-round">person</span>
+<span class="text-[10px] font-medium">Profile</span>
+</div>
+</footer>
+<div class="absolute bottom-1.5 left-1/2 -translate-x-1/2 w-32 h-1.5 bg-slate-900/10 dark:bg-white/10 rounded-full"></div>
+</main>
+<script>
+        // Simple dark mode toggle for demo purposes
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'd' || e.key === 'D') {
+                document.documentElement.classList.toggle('dark');
+            }
+        });
+    </script>
+
+</body></html>

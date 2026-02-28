@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Student Dashboard Home</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            primary: "#3b82f6",
+            "background-light": "#f8fafc",
+            "background-dark": "#0f172a",
+          },
+          fontFamily: {
+            display: ["Inter", "sans-serif"],
+          },
+          borderRadius: {
+            DEFAULT: "1rem",
+            'xl': '1.5rem',
+          },
+        },
+      },
+    };
+  </script>
+<style>
+    body {
+      font-family: 'Inter', sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen pb-24">
+<div class="h-12 w-full"></div>
+<header class="px-5 py-4 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-full overflow-hidden border-2 border-primary">
+<img alt="Student Profile Avatar" class="w-full h-full object-cover bg-white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsuGqh56WiJxB7cVZ4hUB6SRW7A1EwsKISWLynGfQ30bFM0px6xpQsTwhivXGC7LoDV1Bs_kjFAB9OA5xan9T4y4C16vOqpuhs_3Z8MnsspLTmulcKRTtFs3VYC4Q7ZUN-xnzQy0o_LgT-k2b-RhWOq1udJxxbxNgXbzXv2D1PrwfMp0SVZHIpHnS_lX05iAjRIrHI4Ra8jF198zpUlWsWXAId2af06kuYyjeSudO9srvuH5OWEA9JrMVHl1T6xpPdW7Y5W5lUiSw"/>
+</div>
+<div>
+<p class="text-xs text-slate-500 dark:text-slate-400 font-medium uppercase tracking-wider">Welcome back,</p>
+<h1 class="text-xl font-bold">Hi, Alexander!</h1>
+</div>
+</div>
+<div class="flex gap-2">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-white dark:bg-slate-800 shadow-sm border border-slate-100 dark:border-slate-700">
+<span class="material-symbols-rounded text-slate-600 dark:text-slate-300">notifications</span>
+</button>
+</div>
+</header>
+<section class="px-5 grid grid-cols-2 gap-4 mt-4">
+<div class="bg-primary p-4 rounded-xl shadow-lg shadow-blue-500/20 text-white flex flex-col justify-between aspect-square">
+<div class="flex justify-between items-start">
+<span class="material-symbols-rounded opacity-80">grade</span>
+<span class="text-xs font-semibold bg-white/20 px-2 py-0.5 rounded-full">+0.2</span>
+</div>
+<div>
+<p class="text-3xl font-bold">3.85</p>
+<p class="text-sm opacity-80">Current GPA</p>
+</div>
+</div>
+<div class="bg-white dark:bg-slate-800 p-4 rounded-xl shadow-sm border border-slate-100 dark:border-slate-700 flex flex-col justify-between aspect-square">
+<div class="flex justify-between items-start">
+<span class="material-symbols-rounded text-primary">qr_code_2</span>
+<span class="text-xs font-semibold text-green-500 bg-green-50 dark:bg-green-900/30 px-2 py-0.5 rounded-full">Good</span>
+</div>
+<div>
+<p class="text-3xl font-bold text-slate-900 dark:text-white">94%</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">Attendance</p>
+</div>
+</div>
+</section>
+<section class="px-5 mt-8">
+<div class="flex items-center justify-between mb-4">
+<h2 class="text-lg font-bold">Quick Actions</h2>
+</div>
+<div class="grid grid-cols-4 gap-3">
+<button class="flex flex-col items-center gap-2">
+<div class="w-full aspect-square bg-blue-50 dark:bg-blue-900/20 flex items-center justify-center rounded-2xl text-primary">
+<span class="material-symbols-rounded">calendar_month</span>
+</div>
+<span class="text-[11px] font-medium text-slate-600 dark:text-slate-400">Schedule</span>
+</button>
+<button class="flex flex-col items-center gap-2">
+<div class="w-full aspect-square bg-indigo-50 dark:bg-indigo-900/20 flex items-center justify-center rounded-2xl text-indigo-600">
+<span class="material-symbols-rounded">payments</span>
+</div>
+<span class="text-[11px] font-medium text-slate-600 dark:text-slate-400">Fees</span>
+</button>
+<button class="flex flex-col items-center gap-2">
+<div class="w-full aspect-square bg-amber-50 dark:bg-amber-900/20 flex items-center justify-center rounded-2xl text-amber-600">
+<span class="material-symbols-rounded">menu_book</span>
+</div>
+<span class="text-[11px] font-medium text-slate-600 dark:text-slate-400">Courses</span>
+</button>
+<button class="flex flex-col items-center gap-2">
+<div class="w-full aspect-square bg-rose-50 dark:bg-rose-900/20 flex items-center justify-center rounded-2xl text-rose-600">
+<span class="material-symbols-rounded">contact_support</span>
+</div>
+<span class="text-[11px] font-medium text-slate-600 dark:text-slate-400">Support</span>
+</button>
+</div>
+</section>
+<section class="mt-8">
+<div class="px-5 flex items-center justify-between mb-4">
+<h2 class="text-lg font-bold">Upcoming Classes</h2>
+<button class="text-primary text-sm font-semibold">See all</button>
+</div>
+<div class="flex overflow-x-auto gap-4 px-5 no-scrollbar">
+<div class="min-w-[280px] bg-white dark:bg-slate-800 p-5 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-700">
+<div class="flex justify-between items-start mb-4">
+<div class="bg-blue-100 dark:bg-blue-900/40 text-blue-700 dark:text-blue-300 px-3 py-1 rounded-full text-[10px] font-bold uppercase">Engineering</div>
+<span class="text-sm font-medium text-slate-400">09:30 AM</span>
+</div>
+<h3 class="text-lg font-bold mb-1">Advanced Fluid Dynamics</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm mb-4">Prof. Sarah Jenkins • Room 402B</p>
+<div class="flex items-center gap-2">
+<div class="flex -space-x-2">
+<img alt="Student thumbnail" class="w-6 h-6 rounded-full border-2 border-white dark:border-slate-800" src="https://lh3.googleusercontent.com/aida-public/AB6AXuClk8Pw0Nx2SojL1u95j3Wt45TyefD-Zy7iBGPAmGzqJSqdfVgXrb46kpfaP79SrNmRH1HB-Gn4Xc29m2v47yQk7JDBU7_c-yLqMXQ5dMIZBZ_aAHAmWMOeQInpSZyVYZKgHoiXlcFRWfCpFYhnlOsT1dp2uwZ9SwQWIux06zrymzZ5b3D_jTn5OVH6dEdkxjf8w0uwSBkHjEPu7qDNe35s227Vz17cTdv3RNwXgHCX01MdU0qshISqfAUACoIzeIt_8hGiXrknv60"/>
+<img alt="Student thumbnail" class="w-6 h-6 rounded-full border-2 border-white dark:border-slate-800" src="https://lh3.googleusercontent.com/aida-public/AB6AXuATZc6-zqnxAJeJ-mnS0XYsMn5P-wGBpOYx4cufnmsDL0IhHW3XxLZQF74N4DAG3cvpKImqPmBrYzkEdKK9V2zCVoUd0PQamREpOcN5YK040HptczU5ioBlQSKUf_8qrT5XeCxey9XOlLUkuyZ0nN5Cc2fPY4Zg0uQ3a93wdffiUnWjTebTDXvg0B4UCL7Z3pVcEi8um2uQ3PaSzNtVbx2GQlcsQ1UZz0az4HjG9FbrmQaPOSvTeAhu-ltcQ9H1v0psx87vrMTBu24"/>
+<img alt="Student thumbnail" class="w-6 h-6 rounded-full border-2 border-white dark:border-slate-800" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcyt9tVwYwhp-W0tDwIKH_XWn_LIXoESaF9Cqsiz2MJKK6b_sL79xorOBy5RXvE_RM4ii6OVtguhJNLHuWwCz2Mwq-4tAtLfbk9kmOIDMLhljnu0I3xrVBdzrHG2WxYktLrCrywSwG7cN0bGHD_NF0h8JdOd9CULuHjSf-wjdNzhQMkgd9G-aMceU34wb5-78HtqkuP5p85-ONaiouCwd07WFvRVSn9d9ZQi9Xpz0YrLzGx2uX33CA1PSclqYwkQIOfUaBFHSwXsQ"/>
+</div>
+<span class="text-[10px] font-medium text-slate-400">+24 classmates</span>
+</div>
+</div>
+<div class="min-w-[280px] bg-white dark:bg-slate-800 p-5 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-700">
+<div class="flex justify-between items-start mb-4">
+<div class="bg-purple-100 dark:bg-purple-900/40 text-purple-700 dark:text-purple-300 px-3 py-1 rounded-full text-[10px] font-bold uppercase">Maths</div>
+<span class="text-sm font-medium text-slate-400">11:15 AM</span>
+</div>
+<h3 class="text-lg font-bold mb-1">Quantum Calculus II</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm mb-4">Dr. Michael Chen • Hall A</p>
+<div class="flex items-center gap-2">
+<div class="flex -space-x-2">
+<img alt="Student thumbnail" class="w-6 h-6 rounded-full border-2 border-white dark:border-slate-800" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB69KIKiB8DM4SWEwQXJN_4UjEzPR5lVSSaHeZZ8pFRcyYvUtq7tJjKE8Jwb4WTqjkeo7ypbGXj28GR5lQQhDPt7Nu6jC8TkUWDdaFFwQiIexyE_Tt1tnxkIA0IE8rEsxI7wmzx21Cq8swVqDJGoJCHsBTgNXVrOMAI2qpDK88tuKpwfqKmACLUCeEQzClQT5i8gtpzTP2httXRmrGKe6-fpbmivLOv5WPU_s09IFfoyxF8ycrh7FhF4RmNigGFq0TBMB32yjo5ok4"/>
+<img alt="Student thumbnail" class="w-6 h-6 rounded-full border-2 border-white dark:border-slate-800" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuuSoTuqnsUCrCoZQuwmpM7pAqFhbsgNSNrFqXinNk6A2RzDDBLANv060FP00QaOVNPWbRBThDBgdCiCRptVJaxmTeeFfxsLFppTIu5x6eSQ0L6DGUMe1LZhdIs1KcGgT929pTbt5T8Qh3w9beM6XG0awpYdVUW24zXly_oNGytOD86mm5fvNv90KjIBYY9S39Z590lSIH7uWY67OZkz3qLYNvdAZVwLpy_GswEbzWdw5-RWkYTqlH_aU_y1C5Vupgm1DwQd_OkRs"/>
+</div>
+<span class="text-[10px] font-medium text-slate-400">+12 classmates</span>
+</div>
+</div>
+</div>
+</section>
+<section class="px-5 mt-8">
+<div class="flex items-center justify-between mb-4">
+<h2 class="text-lg font-bold">Recent Announcements</h2>
+<button class="text-primary text-sm font-semibold">View all</button>
+</div>
+<div class="space-y-3">
+<div class="flex gap-4 bg-white dark:bg-slate-800 p-4 rounded-xl shadow-sm border border-slate-100 dark:border-slate-700">
+<div class="w-12 h-12 flex-shrink-0 bg-blue-50 dark:bg-blue-900/30 rounded-lg flex items-center justify-center text-primary">
+<span class="material-symbols-rounded">campaign</span>
+</div>
+<div>
+<h4 class="font-bold text-sm leading-tight mb-1">New Library Operating Hours for Finals Week</h4>
+<p class="text-xs text-slate-500 dark:text-slate-400 line-clamp-2">Starting Monday, the central library will be open 24/7 to accommodate study sessions...</p>
+<p class="text-[10px] font-medium text-slate-400 mt-2">2 hours ago • Student Affairs</p>
+</div>
+</div>
+<div class="flex gap-4 bg-white dark:bg-slate-800 p-4 rounded-xl shadow-sm border border-slate-100 dark:border-slate-700">
+<div class="w-12 h-12 flex-shrink-0 bg-amber-50 dark:bg-amber-900/30 rounded-lg flex items-center justify-center text-amber-600">
+<span class="material-symbols-rounded">warning</span>
+</div>
+<div>
+<h4 class="font-bold text-sm leading-tight mb-1">Campus Network Maintenance Notice</h4>
+<p class="text-xs text-slate-500 dark:text-slate-400 line-clamp-2">Scheduled downtime for the main LMS servers this Saturday between 12:00 AM and 04:00 AM.</p>
+<p class="text-[10px] font-medium text-slate-400 mt-2">Yesterday • IT Department</p>
+</div>
+</div>
+<div class="flex gap-4 bg-white dark:bg-slate-800 p-4 rounded-xl shadow-sm border border-slate-100 dark:border-slate-700">
+<div class="w-12 h-12 flex-shrink-0 bg-green-50 dark:bg-green-900/30 rounded-lg flex items-center justify-center text-green-600">
+<span class="material-symbols-rounded">celebration</span>
+</div>
+<div>
+<h4 class="font-bold text-sm leading-tight mb-1">Winter Sports Fest Registrations Open</h4>
+<p class="text-xs text-slate-500 dark:text-slate-400 line-clamp-2">The annual inter-departmental sports tournament is back! Sign up your teams now.</p>
+<p class="text-[10px] font-medium text-slate-400 mt-2">Oct 24 • Sports Committee</p>
+</div>
+</div>
+</div>
+</section>
+<nav class="fixed bottom-0 left-0 right-0 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl border-t border-slate-200 dark:border-slate-800 px-6 pt-3 pb-8 flex justify-between items-center z-50">
+<button class="flex flex-col items-center text-primary">
+<span class="material-symbols-rounded text-[28px] fill-current">home</span>
+<span class="text-[10px] font-bold mt-0.5">Home</span>
+</button>
+<button class="flex flex-col items-center text-slate-400 dark:text-slate-500">
+<span class="material-symbols-rounded text-[28px]">calendar_today</span>
+<span class="text-[10px] font-medium mt-0.5">Schedule</span>
+</button>
+<div class="-mt-12 flex flex-col items-center">
+<button class="w-14 h-14 bg-primary text-white rounded-full flex items-center justify-center shadow-lg shadow-blue-500/40 border-4 border-white dark:border-slate-900">
+<span class="material-symbols-rounded text-[32px]">qr_code_scanner</span>
+</button>
+<span class="text-[10px] font-bold text-primary mt-1 uppercase tracking-tighter">Scan</span>
+</div>
+<button class="flex flex-col items-center text-slate-400 dark:text-slate-500">
+<span class="material-symbols-rounded text-[28px]">description</span>
+<span class="text-[10px] font-medium mt-0.5">Library</span>
+</button>
+<button class="flex flex-col items-center text-slate-400 dark:text-slate-500">
+<span class="material-symbols-rounded text-[28px]">person</span>
+<span class="text-[10px] font-medium mt-0.5">Profile</span>
+</button>
+</nav>
+<div class="fixed bottom-2 left-1/2 -translate-x-1/2 w-32 h-1.5 bg-slate-300 dark:bg-slate-700 rounded-full z-[60]"></div>
+
+</body></html>

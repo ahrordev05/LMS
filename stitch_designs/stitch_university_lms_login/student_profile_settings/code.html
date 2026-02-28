@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Student Profile &amp; Settings</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Lexend', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen">
+<!-- Top Navigation Bar -->
+<div class="sticky top-0 z-50 flex items-center bg-white/80 dark:bg-background-dark/80 backdrop-blur-md px-4 py-3 border-b border-slate-200 dark:border-slate-800 justify-between">
+<div class="text-primary flex size-10 items-center justify-center cursor-pointer">
+<span class="material-symbols-outlined text-2xl">arrow_back_ios</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight flex-1 text-center">Profile &amp; Settings</h2>
+<div class="flex w-10 items-center justify-end">
+<button class="flex items-center justify-center h-10 w-10 bg-transparent text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined text-2xl">more_vert</span>
+</button>
+</div>
+</div>
+<main class="max-w-md mx-auto pb-24">
+<!-- Profile Header Section -->
+<div class="flex flex-col items-center py-8 px-4 bg-white dark:bg-slate-900/50 mb-6 border-b border-slate-200 dark:border-slate-800">
+<div class="relative group">
+<div class="bg-primary/10 rounded-full p-1 border-2 border-primary/20">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-32 w-32 shadow-xl" data-alt="Close up portrait of a male student smiling" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB4pCI6ZfeoZuxsvJ473l5QroWXe4LVN_FprAiNTcKTLMXQ0m0c-lTX8jtKXVLZf4ZKJ-5_YK3Hn7vXy6o7v7YI7U28f6mISU7vMrma4E2LnuMGrnfjvHD08_D1LCJQN-VlFWllkKktuqQW4ymc2c6M8IXXau6VInzhavth_aXgxG8EfZscT37SZ8Eap84aueZXiHn7WUifmowhRNwtteLdeAXDb0fp-nyKyUJvi2S4QAHCpT-dnv6axdnuvv_N42Tbr39c794kYe0");'>
+</div>
+</div>
+<div class="absolute bottom-1 right-1 bg-primary text-white p-2 rounded-full border-2 border-white dark:border-slate-900 flex items-center justify-center">
+<span class="material-symbols-outlined text-sm">edit</span>
+</div>
+</div>
+<div class="mt-4 text-center">
+<h1 class="text-slate-900 dark:text-slate-100 text-2xl font-bold tracking-tight">Alex Johnson</h1>
+<p class="text-slate-500 dark:text-slate-400 text-sm mt-1 font-medium">Student ID: 2024-8842</p>
+<div class="mt-2 inline-flex items-center px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-semibold">
+<span class="material-symbols-outlined text-xs mr-1">school</span>
+                    B.Sc. Computer Science
+                </div>
+</div>
+</div>
+<!-- Settings Categories -->
+<div class="px-4 space-y-6">
+<!-- Account Section -->
+<section>
+<h3 class="text-slate-400 dark:text-slate-500 text-xs font-bold uppercase tracking-widest px-2 mb-2">Account &amp; Privacy</h3>
+<div class="bg-white dark:bg-slate-900 rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 shadow-sm">
+<div class="flex items-center gap-4 px-4 py-4 border-b border-slate-100 dark:border-slate-800 cursor-pointer active:bg-slate-50 dark:active:bg-slate-800">
+<div class="text-primary bg-primary/10 flex items-center justify-center rounded-lg h-10 w-10">
+<span class="material-symbols-outlined">security</span>
+</div>
+<div class="flex-1">
+<p class="text-slate-900 dark:text-slate-100 text-base font-medium">Account Security</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs">Password, 2FA, Login history</p>
+</div>
+<span class="material-symbols-outlined text-slate-400">chevron_right</span>
+</div>
+<div class="flex items-center gap-4 px-4 py-4 border-b border-slate-100 dark:border-slate-800 cursor-pointer active:bg-slate-50 dark:active:bg-slate-800">
+<div class="text-primary bg-primary/10 flex items-center justify-center rounded-lg h-10 w-10">
+<span class="material-symbols-outlined">qr_code_2</span>
+</div>
+<div class="flex-1">
+<p class="text-slate-900 dark:text-slate-100 text-base font-medium">Attendance QR</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs">Your unique student identifier</p>
+</div>
+<span class="material-symbols-outlined text-slate-400">chevron_right</span>
+</div>
+</div>
+</section>
+<!-- Preferences Section -->
+<section>
+<h3 class="text-slate-400 dark:text-slate-500 text-xs font-bold uppercase tracking-widest px-2 mb-2">Preferences</h3>
+<div class="bg-white dark:bg-slate-900 rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 shadow-sm">
+<!-- Language Selection -->
+<div class="flex items-center gap-4 px-4 py-4 border-b border-slate-100 dark:border-slate-800 cursor-pointer active:bg-slate-50 dark:active:bg-slate-800">
+<div class="text-primary bg-primary/10 flex items-center justify-center rounded-lg h-10 w-10">
+<span class="material-symbols-outlined">language</span>
+</div>
+<div class="flex-1">
+<p class="text-slate-900 dark:text-slate-100 text-base font-medium">Language</p>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-slate-500 text-sm">English</span>
+<span class="material-symbols-outlined text-slate-400">unfold_more</span>
+</div>
+</div>
+<!-- Theme Toggle -->
+<div class="flex items-center gap-4 px-4 py-4 border-b border-slate-100 dark:border-slate-800">
+<div class="text-primary bg-primary/10 flex items-center justify-center rounded-lg h-10 w-10">
+<span class="material-symbols-outlined">dark_mode</span>
+</div>
+<div class="flex-1">
+<p class="text-slate-900 dark:text-slate-100 text-base font-medium">Dark Mode</p>
+</div>
+<div class="relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent bg-slate-200 dark:bg-primary transition-colors duration-200 ease-in-out focus:outline-none">
+<span class="translate-x-0 dark:translate-x-5 pointer-events-none inline-block h-5 w-5 transform rounded-full bg-white shadow ring-0 transition duration-200 ease-in-out"></span>
+</div>
+</div>
+<!-- Notifications -->
+<div class="flex items-center gap-4 px-4 py-4 border-b border-slate-100 dark:border-slate-800 cursor-pointer active:bg-slate-50 dark:active:bg-slate-800">
+<div class="text-primary bg-primary/10 flex items-center justify-center rounded-lg h-10 w-10">
+<span class="material-symbols-outlined">notifications</span>
+</div>
+<div class="flex-1">
+<p class="text-slate-900 dark:text-slate-100 text-base font-medium">Notification Preferences</p>
+</div>
+<span class="material-symbols-outlined text-slate-400">chevron_right</span>
+</div>
+</div>
+</section>
+<!-- Danger Zone -->
+<section class="pt-4">
+<button class="w-full flex items-center justify-center gap-2 bg-white dark:bg-slate-900 border border-red-200 dark:border-red-900/30 text-red-600 dark:text-red-400 py-4 rounded-xl font-bold shadow-sm active:scale-[0.98] transition-transform">
+<span class="material-symbols-outlined">logout</span>
+                    Sign Out
+                </button>
+<p class="text-center text-slate-400 text-[10px] mt-4 uppercase tracking-tighter">LMS Enterprise Edition v4.2.0</p>
+</section>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 bg-white/90 dark:bg-background-dark/90 backdrop-blur-lg border-t border-slate-200 dark:border-slate-800 px-6 pb-6 pt-3 z-50">
+<div class="max-w-md mx-auto flex justify-between items-center">
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<p class="text-[10px] font-medium uppercase tracking-wider">Home</p>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">book</span>
+<p class="text-[10px] font-medium uppercase tracking-wider">Courses</p>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">calendar_month</span>
+<p class="text-[10px] font-medium uppercase tracking-wider">Schedule</p>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+<p class="text-[10px] font-bold uppercase tracking-wider">Profile</p>
+</a>
+</div>
+</nav>
+</body></html>
